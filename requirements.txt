@@ -1,0 +1,4 @@
+flash
+git add .
+git commit -m "Add requirements.txt for deployment"
+git push
