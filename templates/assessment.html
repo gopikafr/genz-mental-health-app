@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Assessment - GenZ Mental Health Checking</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>Mental Health Assessment</h1>
+        <p class="subtitle">Answer honestly. Your results are private.</p>
+
+        <form action="/result" method="post">
+
+            <div class="question">
+                <p>1. How often do you feel stressed?</p>
+                <div class="options">
+                    <label><input type="radio" name="q1" value="0">Never</label>
+                    <label><input type="radio" name="q1" value="1">Sometimes</label>
+                    <label><input type="radio" name="q1" value="2">Often</label>
+                    <label><input type="radio" name="q1" value="3">Always</label>
+                </div>
+            </div>
+
+            <div class="question">
+                <p>2. How well do you sleep?</p>
+                <div class="options">
+                    <label><input type="radio" name="q2" value="0">Very Well</label>
+                    <label><input type="radio" name="q2" value="1">Average</label>
+                    <label><input type="radio" name="q2" value="2">Poor</label>
+                    <label><input type="radio" name="q2" value="3">Very Poor</label>
+                </div>
+            </div>
+
+            <div class="question">
+                <p>3. Do you feel overwhelmed by daily tasks?</p>
+                <div class="options">
+                    <label><input type="radio" name="q3" value="0">Never</label>
+                    <label><input type="radio" name="q3" value="1">Sometimes</label>
+                    <label><input type="radio" name="q3" value="2">Often</label>
+                    <label><input type="radio" name="q3" value="3">Always</label>
+                </div>
+            </div>
+
+            <div class="question">
+                <p>4. Do you feel disconnected from friends/family?</p>
+                <div class="options">
+                    <label><input type="radio" name="q4" value="0">Never</label>
+                    <label><input type="radio" name="q4" value="1">Sometimes</label>
+                    <label><input type="radio" name="q4" value="2">Often</label>
+                    <label><input type="radio" name="q4" value="3">Always</label>
+                </div>
+            </div>
+
+            <div class="question">
+                <p>5. Do you compare yourself to others on social media?</p>
+                <div class="options">
+                    <label><input type="radio" name="q5" value="0">Never</label>
+                    <label><input type="radio" name="q5" value="1">Sometimes</label>
+                    <label><input type="radio" name="q5" value="2">Often</label>
+                    <label><input type="radio" name="q5" value="3">Always</label>
+                </div>
+            </div>
+
+            <div class="question">
+                <p>6. Do you feel anxious about your future or career?</p>
+                <div class="options">
+                    <label><input type="radio" name="q6" value="0">Never</label>
+                    <label><input type="radio" name="q6" value="1">Sometimes</label>
+                    <label><input type="radio" name="q6" value="2">Often</label>
+                    <label><input type="radio" name="q6" value="3">Always</label>
+                </div>
+            </div>
+
+            <div class="question">
+                <p>7. Do you struggle to focus on studies/work?</p>
+                <div class="options">
+                    <label><input type="radio" name="q7" value="0">Never</label>
+                    <label><input type="radio" name="q7" value="1">Sometimes</label>
+                    <label><input type="radio" name="q7" value="2">Often</label>
+                    <label><input type="radio" name="q7" value="3">Always</label>
+                </div>
+            </div>
+
+            <div class="question">
+                <p>8. Do you feel emotionally exhausted?</p>
+                <div class="options">
+                    <label><input type="radio" name="q8" value="0">Never</label>
+                    <label><input type="radio" name="q8" value="1">Sometimes</label>
+                    <label><input type="radio" name="q8" value="2">Often</label>
+                    <label><input type="radio" name="q8" value="3">Always</label>
+                </div>
+            </div>
+
+            <div class="question">
+                <p>9. Do you avoid talking about how you really feel?</p>
+                <div class="options">
+                    <label><input type="radio" name="q9" value="0">Never</label>
+                    <label><input type="radio" name="q9" value="1">Sometimes</label>
+                    <label><input type="radio" name="q9" value="2">Often</label>
+                    <label><input type="radio" name="q9" value="3">Always</label>
+                </div>
+            </div>
+
+            <div class="question">
+                <p>10. Do you feel motivated to do things you enjoy?</p>
+                <div class="options">
+                    <label><input type="radio" name="q10" value="3">Never</label>
+                    <label><input type="radio" name="q10" value="2">Sometimes</label>
+                    <label><input type="radio" name="q10" value="1">Often</label>
+                    <label><input type="radio" name="q10" value="0">Always</label>
+                </div>
+            </div>
+
+            <div class="question">
+                <p>11. Do you experience headaches or body tension from stress?</p>
+                <div class="options">
+                    <label><input type="radio" name="q11" value="0">Never</label>
+                    <label><input type="radio" name="q11" value="1">Sometimes</label>
+                    <label><input type="radio" name="q11" value="2">Often</label>
+                    <label><input type="radio" name="q11" value="3">Always</label>
+                </div>
+            </div>
+
+            <div class="question">
+                <p>12. Do you feel supported by people around you?</p>
+                <div class="options">
+                    <label><input type="radio" name="q12" value="3">Never</label>
+                    <label><input type="radio" name="q12" value="2">Sometimes</label>
+                    <label><input type="radio" name="q12" value="1">Often</label>
+                    <label><input type="radio" name="q12" value="0">Always</label>
+                </div>
+            </div>
+
+            <button type="submit" class="btn">Get My Result</button>
+        </form>
+    </div>
+</body>
+</html>
